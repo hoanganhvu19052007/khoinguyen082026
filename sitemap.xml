@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  
+  <!-- Trang chủ / Landing Page chính -->
+  <url>
+    <loc>https://talentsync.ai/</loc>
+    <lastmod>2026-07-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Trang Dành cho Doanh nghiệp (B2B) -->
+  <url>
+    <loc>https://talentsync.ai/doanh-nghiep</loc>
+    <lastmod>2026-07-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Trang Xác thực năng lực -->
+  <url>
+    <loc>https://talentsync.ai/xac-thuc-nang-luc</loc>
+    <lastmod>2026-07-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Trang Blog / Content Hub -->
+  <url>
+    <loc>https://talentsync.ai/blog</loc>
+    <lastmod>2026-07-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Trang Đăng ký -->
+  <url>
+    <loc>https://talentsync.ai/dang-ky</loc>
+    <lastmod>2026-07-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Trang FAQ -->
+  <url>
+    <loc>https://talentsync.ai/cau-hoi-thuong-gap</loc>
+    <lastmod>2026-07-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+</urlset>

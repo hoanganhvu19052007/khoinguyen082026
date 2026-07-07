@@ -1,0 +1,14 @@
+# TalentSync AI - robots.txt
+# https://talentsync.ai/robots.txt
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+
+# Sitemaps
+Sitemap: https://talentsync.ai/sitemap.xml
+
+# Crawl-delay (optional, for polite crawling)
+# Crawl-delay: 1
